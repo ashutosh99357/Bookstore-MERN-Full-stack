@@ -28,7 +28,7 @@ function Banner() {
                         </label>
                         <div className="validator-hint hidden">Enter valid email address</div>
                     </div>
-                    <div> <button className="btn btn-secondary">Secondary</button></div>
+                    <div> <button className="btn btn-secondary">Get Started</button></div>
                 </div>
                 
                 <div className='w-full order-1 md-w-50%'>
